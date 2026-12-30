@@ -1,6 +1,6 @@
 ---
 - name: Playbook to manage Cisco Catalyst Center Device Discovery
-  hosts: catalyst_center_hosts
+  hosts: catalystcenter_host
   connection: local
   gather_facts: no
 
