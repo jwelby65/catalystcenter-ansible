@@ -27,7 +27,7 @@
     # =========================================================================
     - name: Load input variables from vars file when VARS_FILE_PATH is provided
       ansible.builtin.include_vars:
-        file: "{{ VARS_FILE_PATH }}"
+        file: "{{ playbook_dir }}/../../vars/{{ VARS_FILE_PATH | basename }}"
       when:
         - VARS_FILE_PATH is defined
         - VARS_FILE_PATH | length > 0
