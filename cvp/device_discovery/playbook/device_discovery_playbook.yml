@@ -25,7 +25,7 @@
     # =========================================================================
     # Input loading: vars file (VARS_FILE_PATH) or inventory variables
     # =========================================================================
-  - name: Load input variables from vars file when VARS_FILE_PATH is provided
+- name: Load input variables from vars file when VARS_FILE_PATH is provided
   ansible.builtin.include_vars:
     file: "{{ playbook_dir }}/../vars/{{ VARS_FILE_PATH | basename }}"
     when:
